@@ -1,3 +1,4 @@
+/* General Page Styling */
 body {
     font-family: Arial, sans-serif;
     background-color: #121212;
@@ -7,15 +8,14 @@ body {
     padding: 0;
 }
 
-header {
-    background-color: #1e1e1e;
-    padding: 20px;
-    font-size: 24px;
-}
-
+/* Navbar */
 .navbar {
     background-color: #222;
-    padding: 10px 0;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
 }
 
 .navbar a {
@@ -23,6 +23,7 @@ header {
     text-decoration: none;
     padding: 10px 15px;
     font-size: 18px;
+    transition: all 0.3s;
 }
 
 .navbar a:hover {
@@ -30,87 +31,158 @@ header {
     border-radius: 5px;
 }
 
+/* Logo */
 .logo-img img {
-    width: 300px;  /* Adjust width as needed */
-    height: auto;  /* Maintains aspect ratio */
+    width: 250px;  /* Adjusted for better visibility */
+    height: auto;
     display: block;
-    margin: 20px auto;  /* Centers the image */
+    margin: 30px auto;
 }
 
-.section {
-    margin: 20px;
+.project-display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     padding: 20px;
-    background: #1c1c1c;
-    border-radius: 10px;
-    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.1);
 }
 
-#our-work {
-    background: #1c1c1c;
+.image-slider-container {
+    position: relative;
+    width: 60%;
+    overflow: hidden;
+}
+
+.image-slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    width: 100%;
     border-radius: 10px;
-    padding: 30px;
-    margin: 20px;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.left { left: 10px; }
+.right { right: 10px; }
+
+.download-section {
+    width: 35%;
     text-align: center;
-    box-shadow: 0px 0px 10px rgba(255, 0, 127, 0.5);
 }
 
+/* Sections */
+.section {
+    margin: 30px;
+    padding: 25px;
+    background: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(255, 0, 127, 0.3);
+}
+
+.section h2 {
+    color: #ff007f;
+    text-transform: uppercase;
+}
+
+/* Our Work Section */
 .work-item {
-    margin-bottom: 20px;
-    padding: 15px;
     background: #222;
+    padding: 20px;
+    margin: 15px 0;
     border-left: 5px solid #ff007f;
     border-radius: 8px;
     box-shadow: 0px 4px 10px rgba(255, 0, 127, 0.2);
 }
 
-.work-item h3 {
-    color: #ff007f;
-    margin-bottom: 10px;
-}
-
-.work-item p {
-    color: white;
-}
-
+/* Image Styling */
 .image-container img {
     border-radius: 10px;
-    box-shadow: 0px 4px 10px rgba(255, 0, 127, 0.3);
+    box-shadow: 0px 4px 10px rgba(255, 0, 127, 0.4);
+    max-width: 100%;
+    height: auto;
 }
 
+/* Buttons */
 .neon-btn {
-    background-color: #ff007f;
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    font-size: 18px;
-    border-radius: 5px;
-    cursor: pointer;
-    margin-top: 10px;
-}
-
-.neon-btn:hover {
-    background-color: #e60073;
-}
-
-#neon_button {
     background-color: #ff007f;
     color: white;
     border: none;
     padding: 12px 24px;
     font-size: 18px;
-    font-weight: bold;
-    border-radius: 8px;
+    border-radius: 6px;
     cursor: pointer;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    transition: all 0.3s ease-in-out;
-    box-shadow: 0 0 10px #ff007f, 0 0 40px #ff007f, 0 0 80px #ff007f;
-    position: relative;
-    overflow: hidden;
+    margin-top: 15px;
+    transition: all 0.3s;
+    box-shadow: 0 0 10px #ff007f;
 }
 
-#neon_button:hover {
+.neon-btn:hover {
     background-color: #e60073;
-    box-shadow: 0 0 20px #ff007f, 0 0 60px #ff007f, 0 0 100px #ff007f;
+    box-shadow: 0 0 15px #ff007f;
+    transform: scale(1.05);
+}
+
+/* Member List */
+.member-list {
+    list-style: none;
+    padding: 0;
+    font-size: 18px;
+}
+
+.member-list li {
+    background: #222;
+    color: white;
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 5px rgba(255, 0, 127, 0.3);
+}
+
+/* Feedback Form */
+.feedback-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ff007f;
+    border-radius: 5px;
+    background: #1c1c1c;
+    color: white;
+}
+
+.feedback-form button {
+    background-color: #ff007f;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.feedback-form button:hover {
+    background-color: #e60073;
+    box-shadow: 0 0 10px #ff007f;
     transform: scale(1.05);
 }

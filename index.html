@@ -26,28 +26,18 @@
         </h1>
 
         <h1 class="main-text">Our First Lab Session Experience</h1>
-
-        <!-- Button to open Modal -->
-        <button id="neon_button">Explore our members</button>
-
-        <!-- Modal -->
-        <div id="group-members" class="group-members">
-            <div class="modal-content">
-                <span class="close-btn cursor-pointer">&times;</span>
-                <h2 class="modal-heading">Group Members</h2>
-                <span class="modal-text">
-                    Umema Batool</br>
-                    Tehreem Khurram</br>
-                    Tehreem Javed</br>
-                    Urooj Shahab</br>
-                    Syeda Laiba Zehra</br>
-                    Maha</br>
-                    Maria Qureshi</br>
-                    Rida Naseer</br>
-                    Saad Akhter</br>
-                </span>
-            </div>
-        </div>
+            <h2>Our Team</h2>
+            <ul class="member-list">
+                <li>Umema Batool</li>
+                <li>Tehreem Khurram</li>
+                <li>Tehreem Javed</li>
+                <li>Urooj Shahab</li>
+                <li>Syeda Laiba Zehra</li>
+                <li>Maha</li>
+                <li>Maria Qureshi</li>
+                <li>Rida Naseer</li>
+                <li>Saad Akhter</li>
+            </ul>        
 
         <section class="section glass" id="our-work">
             <h2>Our Work</h2>
@@ -55,7 +45,7 @@
             <!-- Problem Statement -->
             <div class="work-item">
                 <h3>Problem Statement</h3>
-                <p>Alert boxes will appear on the screen at random intervals.
+                <p>Problem 4.21: Alert boxes will appear on the screen at random intervals.
                     The user must click "OK" as quickly as possible.
                     As soon as user clicks  "OK," the reaction time is measured in seconds or milliseconds.
                     This process is repeated n times.
@@ -78,13 +68,20 @@
                 </div>
             </div>
         </section>
-        
 
-        <section class="section" id="project-look">
-            <h2>How Our Project Looks Like</h2>
-            <p>Description of the project with images.</p>
-            <div class="image-container">
-                <img src="placeholder.jpg" alt="Project Preview" width="300">
+        <section class="section project-display">
+            <div class="image-slider-container">
+                <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+                <div class="image-slider">
+                    <img class="slide" src="images/project1.jpg" alt="Project Image 1">
+                    <img class="slide" src="images/project2.jpg" alt="Project Image 2">
+                    <img class="slide" src="images/project3.jpg" alt="Project Image 3">
+                </div>
+                <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+            </div>
+            <div class="download-section">
+                <h2>Download Source Code</h2>
+                <a href="downloads/alert box lab.zip" download class="neon-btn">Download</a>
             </div>
         </section>
 
@@ -107,7 +104,9 @@
 
         <section class="section" id="about-us">
             <h2>About Us</h2>
-            <p>We are a group of enthusiastic developers working on an interactive application.</p>
+            <p>We are a passionate team of developers dedicated to building innovative and interactive applications. Our goal is to create seamless, user-friendly experiences that enhance collaboration, productivity, and engagement.
+                Driven by creativity and technical expertise, we embrace cutting-edge technologies to develop solutions that empower users. Whether it's real-time collaboration, intelligent automation, or intuitive interfaces, we strive to push the boundaries of digital innovation.
+                Join us on our journey as we continue to innovate, learn, and create impactful applications for the future!</p>
         </section>
 
         <section class="section" id="about-session">

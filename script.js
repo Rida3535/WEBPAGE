@@ -22,3 +22,13 @@ window.addEventListener("click", function(event) {
         document.getElementById("group-members").style.display = "none";
     }
 });
+
+let currentIndex = 0;
+function showSlide(index) {
+    const slides = document.querySelectorAll(".slide");
+    if (index >= slides.length) currentIndex = 0;
+    if (index < 0) currentIndex = slides.length - 1;
+    document.querySelector(".image-slider").style.transform = `translateX(${-currentIndex * 100}%)`;
+}
+function nextSlide() { currentIndex++; showSlide(currentIndex); }
+function prevSlide() { currentIndex--; showSlide(currentIndex); }
