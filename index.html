@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Overview</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Linking CSS -->
+</head>
+<body>
+
+    <div class="content">
+        <div class="navbar">
+            <a href="#project-look">Project Look</a>
+            <a href="#analysis">Analysis</a>
+            <a href="#faqs">FAQs</a>
+            <a href="#about-us">About Us</a>
+            <a href="#about-session">Session</a>
+            <a href="#challenger-activity">Challenge</a>>
+            <a href="#download">Download</a>
+            <a href="#feedback">Feedback</a>
+        </div>
+
+        <h1 class="logo-img">
+            <img src="logo.png" alt="Logo">
+        </h1>
+
+        <h1 class="main-text">Our First Lab Session Experience</h1>
+
+        <!-- Button to open Modal -->
+        <button id="neon_button">Explore our members</button>
+
+        <!-- Modal -->
+        <div id="group-members" class="group-members">
+            <div class="modal-content">
+                <span class="close-btn cursor-pointer">&times;</span>
+                <h2 class="modal-heading">Group Members</h2>
+                <span class="modal-text">
+                    Umema Batool</br>
+                    Tehreem Khurram</br>
+                    Tehreem Javed</br>
+                    Urooj Shahab</br>
+                    Syeda Laiba Zehra</br>
+                    Maha</br>
+                    Maria Qureshi</br>
+                    Rida Naseer</br>
+                    Saad Akhter</br>
+                </span>
+            </div>
+        </div>
+
+        <section class="section" id="project-look">
+            <h2>How Our Project Looks Like</h2>
+            <p>Description of the project with images.</p>
+            <div class="image-container">
+                <img src="placeholder.jpg" alt="Project Preview" width="300">
+            </div>
+        </section>
+
+        <section class="section" id="analysis">
+            <h2>What We Analyzed</h2>
+            <p>Our analysis, including problem statement and insights.</p>
+        </section>
+
+        <section class="section" id="faqs">
+            <h2>FAQs</h2>
+            <div class="faq-item">
+                <strong>Q: What is the purpose of this project?</strong>
+                <p>A: This project aims to provide insights into...</p>
+            </div>
+            <div class="faq-item">
+                <strong>Q: How can I contribute?</strong>
+                <p>A: You can contribute by...</p>
+            </div>
+        </section>
+
+        <section class="section" id="about-us">
+            <h2>About Us</h2>
+            <p>We are a group of enthusiastic developers working on an interactive application.</p>
+        </section>
+
+        <section class="section" id="about-session">
+            <h2>About the Session</h2>
+            <p>Our lab session focused on creating an engaging web application.</p>
+        </section>
+
+        <section class="section" id="challenger-activity">
+            <h2>Challenger’s Activity</h2>
+            <p>Engage in our interactive challenges!</p>
+        </section>
+
+        <section class="section" id="download">
+            <h2>Download</h2>
+            <p>Click the button below to download project resources.</p>
+            <a href="downloads/IAD PPT.pdf" download class="neon-btn">Download Slides</a>
+            <a href="downloads/alert box lab.zip" download class="neon-btn">Download Source Code</a>
+        </section>
+
+        <section class="section" id="feedback">
+            <h2>Feedback</h2>
+            <form class="feedback-form" id="feedbackForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="message">Your Feedback:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </div>
+
+    <script src="script.js"></script> <!-- Linking JS -->
+</body>
+</html>
