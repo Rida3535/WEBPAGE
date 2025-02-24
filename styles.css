@@ -50,16 +50,18 @@ body {
     position: relative;
     width: 60%;
     overflow: hidden;
+    margin: auto;
 }
 
 .image-slider {
     display: flex;
+    width: 400%; /* 4 slides, so width should be 4 times */
     transition: transform 0.5s ease-in-out;
 }
 
 .slide {
-    width: 100%;
-    border-radius: 10px;
+    width: 25%; /* Each slide should take equal space */
+    flex-shrink: 0;
 }
 
 .arrow {
