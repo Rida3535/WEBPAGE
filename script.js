@@ -23,12 +23,13 @@ window.addEventListener("click", function(event) {
     }
 });
 
-let currentIndex = 0;
 function showSlide(index) {
     const slides = document.querySelectorAll(".slide");
+    if (slides.length === 0) return;  // Prevent errors if no slides exist
+
     if (index >= slides.length) currentIndex = 0;
     if (index < 0) currentIndex = slides.length - 1;
+
     document.querySelector(".image-slider").style.transform = `translateX(${-currentIndex * 100}%)`;
 }
-function nextSlide() { currentIndex++; showSlide(currentIndex); }
-function prevSlide() { currentIndex--; showSlide(currentIndex); }
+
