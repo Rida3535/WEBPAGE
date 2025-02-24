@@ -23,46 +23,19 @@ window.addEventListener("click", function(event) {
     }
 });
 
-let startX = 0;
-let currentIndex = 0;
-const slides = document.querySelectorAll(".slide");
-const totalSlides = slides.length;
-const slider = document.querySelector(".slider");
+document.addEventListener("DOMContentLoaded", function () {
+    var swiper = new Swiper(".swiper", {  
+        loop: true,
+        slidesPerView: 1,  
+        spaceBetween: 20,
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+    });
+});
 
-// Button navigation
-document.querySelector(".prev").addEventListener("click", () => moveSlide(-1));
-document.querySelector(".next").addEventListener("click", () => moveSlide(1));
-
-// Touch gestures for mobile
-slider.addEventListener("touchstart", handleTouchStart, false);
-slider.addEventListener("touchmove", handleTouchMove, false);
-slider.addEventListener("touchend", handleTouchEnd, false);
-
-function handleTouchStart(event) {
-    startX = event.touches[0].clientX;
-}
-
-function handleTouchMove(event) {
-    let moveX = event.touches[0].clientX;
-    let diff = moveX - startX;
-    slider.style.transform = `translateX(${diff - currentIndex * 100}%)`;
-}
-
-function handleTouchEnd(event) {
-    let endX = event.changedTouches[0].clientX;
-    let diff = startX - endX;
-
-    if (diff > 50) {
-        moveSlide(1); // Swipe Left → Next Slide
-    } else if (diff < -50) {
-        moveSlide(-1); // Swipe Right → Previous Slide
-    } else {
-        slider.style.transform = `translateX(-${currentIndex * 100}%)`; // Reset if no major swipe
-    }
-}
-
-function moveSlide(direction) {
-    currentIndex = (currentIndex + direction + totalSlides) % totalSlides;
-    slider.style.transition = "transform 0.5s ease-in-out";
-    slider.style.transform = `translateX(-${currentIndex * 100}%)`;
-}

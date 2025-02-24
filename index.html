@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project Overview</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <link rel="stylesheet" href="styles.css"> <!-- Linking CSS -->
 </head>
 
@@ -17,7 +19,7 @@
             <a href="#analysis">Analysis</a>
             <a href="#faqs">FAQs</a>
             <a href="#about-us">About Us</a>
-            <a href="#challenger-activity">Challenge</a>>
+            <a href="#challenger-activity">Challenge</a>
             <a href="#download">Download</a>
             <a href="#feedback">Feedback</a>
         </div>
@@ -68,7 +70,8 @@
                     recorded reaction times and dividing by the total number of alerts clicked. The final result is
                     displayed to the user, providing insight into their reaction speed. Our approach ensures an engaging
                     experience by incorporating <b>UI elements, efficient DOM manipulation, and smooth transitions</b>,
-                    making the test both challenging and visually dynamic.</p>
+                    making the test both challenging and visually dynamic.
+                </p>
             </div>
 
             <!-- Flowchart -->
@@ -82,24 +85,27 @@
         </section>
 
         <section class="section project-display" id="project-look">
-            <div class="slider-container">
-                <div class="slider">
-                    <img class="slide" src="images/project1.jpg" alt="Project 1">
-                    <img class="slide" src="images/project2.jpg" alt="Project 2">
-                    <img class="slide" src="images/project3.jpg" alt="Project 3">
-                    <img class="slide" src="images/project4.jpg" alt="Project 4">
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="images/project1.jpg" alt="Project 1"></div>
+                    <div class="swiper-slide"><img src="images/project2.jpg" alt="Project 2"></div>
+                    <div class="swiper-slide"><img src="images/project3.jpg" alt="Project 3"></div>
+                    <div class="swiper-slide"><img src="images/project4.jpg" alt="Project 4"></div>
                 </div>
-                <!-- 🔹 Move buttons inside `.slider-container` -->
-                <button class="prev">◀</button>
-                <button class="next">▶</button>
+                <!-- Navigation Buttons -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
             </div>
-        
+            
             <div class="download-section">
                 <h2>Download</h2>
                 <a href="downloads/alert box lab.zip" download class="neon-btn">Explore Our Project</a>
             </div>
         </section>
-           
+        
+
 
         <section class="section" id="analysis">
             <h2>What We Analyzed</h2>
@@ -107,19 +113,27 @@
             <!-- Problem Statement -->
             <div class="work-item">
                 <h3>Actual Problem Analysis</h3>
-                <p>The original problem focuses on measuring browser and system performance by continuously displaying alert boxes for 10 seconds and calculating how many alerts appear per second. After this phase, a 2-second reporting period displays results. The objective is to test how efficiently a browser can generate alert boxes using only the Date object for timing, ensuring consistency across different systems. The problem primarily evaluates system speed rather than user interaction.</p>
+                <p>The original problem focuses on measuring browser and system performance by continuously displaying
+                    alert boxes for 10 seconds and calculating how many alerts appear per second. After this phase, a
+                    2-second reporting period displays results. The objective is to test how efficiently a browser can
+                    generate alert boxes using only the Date object for timing, ensuring consistency across different
+                    systems. The problem primarily evaluates system speed rather than user interaction.</p>
             </div>
 
             <!-- Approach to Solution -->
             <div class="work-item">
                 <h3>Enhancements in the Custom Problem</h3>
-                <p>Our custom problem shifts the focus from browser performance to human reaction time measurement. Instead of testing how fast alerts appear, we measure how quickly users respond to random alert prompts. Alerts appear at random intervals and positions, requiring users to react as fast as possible. We further enhance the problem by introducing:
+                <p>Our custom problem shifts the focus from browser performance to human reaction time measurement.
+                    Instead of testing how fast alerts appear, we measure how quickly users respond to random alert
+                    prompts. Alerts appear at random intervals and positions, requiring users to react as fast as
+                    possible. We further enhance the problem by introducing:
 
                     <li><b>Adaptive Difficulty</b> (reducing time intervals dynamically).</li>
                     <li><b>Leaderboard Integration</b> (tracking and displaying best reaction times).</li>
                     <li><b>Different Alert Types</b> (varying colors or shapes for cognitive challenge).</li>
                     <li><b>Multi-User Mode</b> (allowing competitive play).</li>
-                    <li><b>Accessibility Features</b> (sound or keyboard-based alerts).</li></div>
+                    <li><b>Accessibility Features</b> (sound or keyboard-based alerts).</li>
+            </div>
         </section>
 
         <section class="section" id="faqs">
