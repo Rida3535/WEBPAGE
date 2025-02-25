@@ -56,15 +56,11 @@ document.addEventListener("DOMContentLoaded", function () {
         console.error("Swiper is not defined! Check script loading order.");
     }
 
-    // Navbar Hamburger Toggle
+    // Navbar Hamburger Toggle (Fixed)
     const hamburger = document.querySelector(".hamburger");
-    const navLinks = document.querySelector(".navbar-links");
+    const navbarLinks = document.querySelector(".navbar-links");
 
-    if (hamburger && navLinks) {
-        hamburger.addEventListener("click", function () {
-            navLinks.classList.toggle("active");
-        });
-    } else {
-        console.warn("Hamburger menu elements not found.");
-    }
+    hamburger.addEventListener("click", function () {
+        navbarLinks.classList.toggle("active"); // Toggle class
+    });
 });

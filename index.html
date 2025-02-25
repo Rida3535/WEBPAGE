@@ -11,22 +11,28 @@
 
 <body>
 
-    <div class="content">
-        <div class="navbar">
-            <h1 class="logo-img">
-                <img src="images/logo.png" alt="Logo" width="68" height="55">
-            </h1>
-            <a href="#our-work">Our Work</a>
-            <a href="#project-look">Project Look</a>
-            <a href="#analysis">Analysis</a>
-            <a href="#faqs">FAQs</a>
-            <a href="#about-us">About Us</a>
-            <a href="#challenger-activity">Challenge</a>
-            <a href="#download">Download</a>
-            <a href="#feedback">Feedback</a>
+    <div class="navbar">
+        <div class="logo-img">
+            <img src="images/logo.png" alt="Logo" width="69" height="50">
+            <h2>GROUP 8</h2>
         </div>
 
-        <div class="team-content">
+        <div class="hamburger">&#9776;</div> <!-- Hamburger Icon -->
+
+        <div class="navbar-links">
+            <ul>
+                <li><a href="#our-work">Our Project</a></li>
+                <li><a href="#project-look">Project Showcase</a></li>
+                <li><a href="#analysis">Insights</a></li>
+                <li><a href="#faqs">Q/A</a></li>
+                <li><a href="#about-us">About Us</a></li>
+                <li><a href="#download">Get the Presentation</a></li>
+                <li><a href="#feedback">Feedback</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="team-content">
         <h1 class="main-text">Our First Lab Session Experience</h1>
         <h2>Team Members</h2>
         <ul class="member-list">
@@ -39,51 +45,54 @@
             <li>Maria Qureshi</li>
             <li>Rida Naseer</li>
             <li>Saad Akhter</li>
-        </ul></div>
+        </ul>
+    </div>
 
-        <section class="section glass" id="our-work">
-            <h2>Our Work</h2>
+    <section class="section glass" id="our-work">
+        <h2>Our Project</h2>
 
-            <!-- Problem Statement -->
-            <div class="work-item">
-                <h3>Problem Statement</h3>
-                <p>Problem 4.21: Alert boxes will appear on the screen at random intervals.
-                    The user must click "OK" as quickly as possible.
-                    As soon as user clicks "OK," the reaction time is measured in seconds or milliseconds.
-                    This process is repeated n times.
-                    Finally, the average reaction time is calculated by dividing the sum of all reaction times by n.
-                </p>
+        <!-- Problem Statement -->
+        <div class="work-item">
+            <h3>Problem Statement</h3>
+            <p><b>Problem 4.21:</b> Alert boxes will appear on the screen at random intervals.
+                The user must click "OK" as quickly as possible.
+                As soon as user clicks "OK," the reaction time is measured in seconds or milliseconds.
+                This process is repeated n times.
+                Finally, the average reaction time is calculated by dividing the sum of all reaction times by n.
+            </p>
+        </div>
+
+        <!-- Approach to Solution -->
+        <div class="work-item">
+            <h3>Our Approach</h3>
+            <p>Our approach to solving Problem 4.21 focuses on creating an interactive web-based reaction time test
+                using JavaScript. The test begins when the user clicks the <b>Start</b> button, initializing
+                variables to track the session and ensuring previous results are hidden. Alerts appear on the screen
+                at <b>random positions and intervals</b> (ranging from 300ms to 1500ms) for a duration of
+                <b>seconds</b>. Each alert box contains an "OK" button, which the user must click as quickly as
+                possible. The <b>time</b> is calculated by recording the time difference between when the alert
+                appeared and when the user clicked "OK," storing these values in an array. Once the test duration
+                ends, all remaining alerts fade out, and the <b>reaction time</b> is calculated by summing all
+                recorded reaction times and dividing by the total number of alerts clicked. The final result is
+                displayed to the user, providing insight into their reaction speed. Our approach ensures an engaging
+                experience by incorporating <b>UI elements, efficient DOM manipulation, and smooth transitions</b>,
+                making the test both challenging and visually dynamic.
+            </p>
+        </div>
+
+        <!-- Flowchart -->
+        <div class="work-item">
+            <h3>Flowchart</h3>
+            <p>Below is a visual representation of how our system works.</p>
+            <div class="image-container">
+                <img src="images/flowchart.png" alt="Project Flowchart" width="500">
             </div>
+        </div>
+    </section>
 
-            <!-- Approach to Solution -->
-            <div class="work-item">
-                <h3>Our Approach</h3>
-                <p>Our approach to solving Problem 4.21 focuses on creating an interactive web-based reaction time test
-                    using JavaScript. The test begins when the user clicks the <b>Start</b> button, initializing
-                    variables to track the session and ensuring previous results are hidden. Alerts appear on the screen
-                    at <b>random positions and intervals</b> (ranging from 300ms to 1500ms) for a duration of
-                    <b>seconds</b>. Each alert box contains an "OK" button, which the user must click as quickly as
-                    possible. The <b>time</b> is calculated by recording the time difference between when the alert
-                    appeared and when the user clicked "OK," storing these values in an array. Once the test duration
-                    ends, all remaining alerts fade out, and the <b>reaction time</b> is calculated by summing all
-                    recorded reaction times and dividing by the total number of alerts clicked. The final result is
-                    displayed to the user, providing insight into their reaction speed. Our approach ensures an engaging
-                    experience by incorporating <b>UI elements, efficient DOM manipulation, and smooth transitions</b>,
-                    making the test both challenging and visually dynamic.
-                </p>
-            </div>
-
-            <!-- Flowchart -->
-            <div class="work-item">
-                <h3>Flowchart</h3>
-                <p>Below is a visual representation of how our system works.</p>
-                <div class="image-container">
-                    <img src="images/flowchart.png" alt="Project Flowchart" width="500">
-                </div>
-            </div>
-        </section>
-
-        <section class="section project-display" id="project-look">
+    <section class="section project-display" id="project-look">
+        <h2>Project Showcase</h2>
+        <div class="swiper-download-container">
             <div class="swiper">
                 <div class="swiper-wrapper">
                     <div class="swiper-slide"><img src="images/project1.jpg" alt="Project 1"></div>
@@ -97,89 +106,85 @@
                 <!-- Pagination -->
                 <div class="swiper-pagination"></div>
             </div>
-            
+    
             <div class="download-section">
                 <h2>Download</h2>
                 <a href="downloads/alert box lab.zip" download class="neon-btn">Explore Our Project</a>
             </div>
-        </section>
-        
+        </div>
+    </section>
 
 
-        <section class="section" id="analysis">
-            <h2>What We Analyzed</h2>
 
-            <!-- Problem Statement -->
-            <div class="work-item">
-                <h3>Actual Problem Analysis</h3>
-                <p>The original problem focuses on measuring browser and system performance by continuously displaying
-                    alert boxes for 10 seconds and calculating how many alerts appear per second. After this phase, a
-                    2-second reporting period displays results. The objective is to test how efficiently a browser can
-                    generate alert boxes using only the Date object for timing, ensuring consistency across different
-                    systems. The problem primarily evaluates system speed rather than user interaction.</p>
-            </div>
+    <section class="section" id="analysis">
+        <h2>Insights</h2>
 
-            <!-- Approach to Solution -->
-            <div class="work-item">
-                <h3>Enhancements in the Custom Problem</h3>
-                <p>Our custom problem shifts the focus from browser performance to human reaction time measurement.
-                    Instead of testing how fast alerts appear, we measure how quickly users respond to random alert
-                    prompts. Alerts appear at random intervals and positions, requiring users to react as fast as
-                    possible. We further enhance the problem by introducing:
+        <!-- Problem Statement -->
+        <div class="work-item">
+            <h3>Actual Problem Analysis</h3>
+            <p>The original problem focuses on measuring browser and system performance by continuously displaying
+                alert boxes for 10 seconds and calculating how many alerts appear per second. After this phase, a
+                2-second reporting period displays results. The objective is to test how efficiently a browser can
+                generate alert boxes using only the Date object for timing, ensuring consistency across different
+                systems. The problem primarily evaluates system speed rather than user interaction.</p>
+        </div>
 
-                    <li><b>Adaptive Difficulty</b> (reducing time intervals dynamically).</li>
-                    <li><b>Leaderboard Integration</b> (tracking and displaying best reaction times).</li>
-                    <li><b>Different Alert Types</b> (varying colors or shapes for cognitive challenge).</li>
-                    <li><b>Multi-User Mode</b> (allowing competitive play).</li>
-                    <li><b>Accessibility Features</b> (sound or keyboard-based alerts).</li>
-            </div>
-        </section>
+        <!-- Approach to Solution -->
+        <div class="work-item">
+            <h3>Enhancements in the Custom Problem</h3>
+            <p>Our custom problem shifts the focus from browser performance to human reaction time measurement.
+                Instead of testing how fast alerts appear, we measure how quickly users respond to random alert
+                prompts. Alerts appear at random intervals and positions, requiring users to react as fast as
+                possible. We further enhance the problem by introducing:
 
-        <section class="section" id="faqs">
-            <h2>FAQs</h2>
-            <div class="faq-item">
-                <strong>Q: What is the purpose of this project?</strong>
-                <p>A: This project aims to provide insights into...</p>
-            </div>
-            <div class="faq-item">
-                <strong>Q: How can I contribute?</strong>
-                <p>A: You can contribute by...</p>
-            </div>
-        </section>
+                <li><b>Adaptive Difficulty</b> (reducing time intervals dynamically).</li>
+                <li><b>Leaderboard Integration</b> (tracking and displaying best reaction times).</li>
+                <li><b>Different Alert Types</b> (varying colors or shapes for cognitive challenge).</li>
+                <li><b>Multi-User Mode</b> (allowing competitive play).</li>
+                <li><b>Accessibility Features</b> (sound or keyboard-based alerts).</li>
+        </div>
+    </section>
 
-        <section class="section" id="about-us">
-            <h2>About Us</h2>
-            <p>We are a passionate team of developers dedicated to building innovative and interactive applications. Our
-                goal is to create seamless, user-friendly experiences that enhance collaboration, productivity, and
-                engagement.
-                Driven by creativity and technical expertise, we embrace cutting-edge technologies to develop solutions
-                that empower users. Whether it's real-time collaboration, intelligent automation, or intuitive
-                interfaces, we strive to push the boundaries of digital innovation.
-                Join us on our journey as we continue to innovate, learn, and create impactful applications for the
-                future!</p>
-        </section>
+    <section class="section" id="faqs">
+        <h2>Q/A</h2>
+        <div class="faq-item">
+            <strong>Q: What is the purpose of this project?</strong>
+            <p>A: This project aims to provide insights into...</p>
+        </div>
+        <div class="faq-item">
+            <strong>Q: How can I contribute?</strong>
+            <p>A: You can contribute by...</p>
+        </div>
+    </section>
 
-        <section class="section" id="challenger-activity">
-            <h2>Challenger’s Activity</h2>
-            <p>Engage in our interactive challenges!</p>
-        </section>
+    <section class="section" id="about-us">
+        <h2>About Us</h2>
+        <p>We are a passionate team of developers dedicated to building innovative and interactive applications. Our
+            goal is to create seamless, user-friendly experiences that enhance collaboration, productivity, and
+            engagement.
+            Driven by creativity and technical expertise, we embrace cutting-edge technologies to develop solutions
+            that empower users. Whether it's real-time collaboration, intelligent automation, or intuitive
+            interfaces, we strive to push the boundaries of digital innovation.
+            Join us on our journey as we continue to innovate, learn, and create impactful applications for the
+            future!</p>
+    </section>
 
-        <section class="section" id="download">
-            <h2>Download Slides</h2>
-            <p>Click the button below to download project resources.</p>
-            <a href="downloads/IAD PPT.pdf" download class="neon-btn">Download Slides</a>
-        </section>
+    <section class="section" id="download">
+        <h2>Get the Presentation</h2>
+        <p>Click the button below to download project resources.</p>
+        <a href="downloads/IAD PPT.pdf" download class="neon-btn">Download Slides</a>
+    </section>
 
-        <section class="section" id="feedback">
-            <h2>Feedback</h2>
-            <form class="feedback-form" id="feedbackForm">
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required>
-                <label for="message">Your Feedback:</label>
-                <textarea id="message" name="message" required></textarea>
-                <button type="submit">Submit</button>
-            </form>
-        </section>
+    <section class="section" id="feedback">
+        <h2>Feedback</h2>
+        <form class="feedback-form" id="feedbackForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="message">Your Feedback:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
