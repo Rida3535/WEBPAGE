@@ -15,13 +15,14 @@ document.addEventListener("DOMContentLoaded", function () {
     // Modal functionality
     const neonButton = document.getElementById("neon_button");
     const groupMembers = document.getElementById("group-members");
+    const closeBtn = document.querySelector(".close-btn");
 
-    if (neonButton && groupMembers) {
+    if (neonButton && groupMembers && closeBtn) {
         neonButton.addEventListener("click", function () {
             groupMembers.style.display = "block";
         });
 
-        document.querySelector(".close-btn").addEventListener("click", function () {
+        closeBtn.addEventListener("click", function () {
             groupMembers.style.display = "none";
         });
 
@@ -53,5 +54,17 @@ document.addEventListener("DOMContentLoaded", function () {
         console.log("Swiper initialized successfully.");
     } else {
         console.error("Swiper is not defined! Check script loading order.");
+    }
+
+    // Navbar Hamburger Toggle
+    const hamburger = document.querySelector(".hamburger");
+    const navLinks = document.querySelector(".navbar-links");
+
+    if (hamburger && navLinks) {
+        hamburger.addEventListener("click", function () {
+            navLinks.classList.toggle("active");
+        });
+    } else {
+        console.warn("Hamburger menu elements not found.");
     }
 });
