@@ -1,41 +1,57 @@
-function showAlert() {
-    alert("Hello! Welcome to our interactive game UI!");
-}
+document.addEventListener("DOMContentLoaded", function () {
+    console.log("DOM fully loaded.");
 
-document.getElementById("feedbackForm").addEventListener("submit", function(event) {
-    event.preventDefault();
-    alert("Thank you for your feedback!");
-});
+    // Feedback Form
+    const feedbackForm = document.getElementById("feedbackForm");
+    if (feedbackForm) {
+        feedbackForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            alert("Thank you for your feedback!");
+        });
+    } else {
+        console.warn("Feedback form not found.");
+    }
 
-// Modal functionality
-document.getElementById("neon_button").addEventListener("click", function() {
-    document.getElementById("group-members").style.display = "block";
-});
+    // Modal functionality
+    const neonButton = document.getElementById("neon_button");
+    const groupMembers = document.getElementById("group-members");
 
-document.querySelector(".close-btn").addEventListener("click", function() {
-    document.getElementById("group-members").style.display = "none";
-});
+    if (neonButton && groupMembers) {
+        neonButton.addEventListener("click", function () {
+            groupMembers.style.display = "block";
+        });
 
-// Close modal when clicking outside
-window.addEventListener("click", function(event) {
-    if (event.target === document.getElementById("group-members")) {
-        document.getElementById("group-members").style.display = "none";
+        document.querySelector(".close-btn").addEventListener("click", function () {
+            groupMembers.style.display = "none";
+        });
+
+        window.addEventListener("click", function (event) {
+            if (event.target === groupMembers) {
+                groupMembers.style.display = "none";
+            }
+        });
+    } else {
+        console.warn("Modal elements not found.");
+    }
+
+    // Swiper Initialization
+    if (typeof Swiper !== "undefined") {
+        var swiper = new Swiper(".swiper", {
+            loop: true,
+            slidesPerView: 1,
+            spaceBetween: 20,
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+        });
+
+        console.log("Swiper initialized successfully.");
+    } else {
+        console.error("Swiper is not defined! Check script loading order.");
     }
 });
-
-document.addEventListener("DOMContentLoaded", function () {
-    var swiper = new Swiper(".swiper", {  
-        loop: true,
-        slidesPerView: 1,  
-        spaceBetween: 20,
-        navigation: {
-            nextEl: ".swiper-button-next",
-            prevEl: ".swiper-button-prev",
-        },
-        pagination: {
-            el: ".swiper-pagination",
-            clickable: true,
-        },
-    });
-});
-

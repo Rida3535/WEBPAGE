@@ -6,23 +6,43 @@ body {
     text-align: center;
     margin: 0;
     padding: 0;
+    text-decoration: none;
 }
 
 /* Navbar */
 .navbar {
     background-color: #222;
-    padding: 15px 0;
     display: flex;
-    justify-content: center;
-    gap: 15px;
+    align-items: center;
+    justify-content: space-between; /* Space between logo and links */
+    padding: 0px 10px;
     flex-wrap: wrap;
+}
+
+/* Logo Styling */
+.logo-img img {
+    width: 120px; /* Adjust size */
+    height: auto;
+    display: block;
+}
+
+.logo-img {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+/* Navbar Links */
+.navbar-links {
+    display: flex;
+    gap: 10px;
 }
 
 .navbar a {
     color: white;
     text-decoration: none;
-    padding: 10px 15px;
-    font-size: 18px;
+    padding: 10px 10px;
+    font-size: 15px;
     transition: all 0.3s;
 }
 
@@ -31,12 +51,26 @@ body {
     border-radius: 5px;
 }
 
-/* Logo */
-.logo-img img {
-    width: 250px;  /* Adjusted for better visibility */
-    height: auto;
-    display: block;
-    margin: 30px auto;
+.main-text {
+     color: #ff007f;
+}
+
+.team-content {
+    background-image: url('images/team-background.jpg'); /* Adjust path if needed */
+    background-size: cover;  /* Ensures full coverage */
+    background-position: center;  /* Centers the image */
+    background-repeat: no-repeat;  /* Prevents tiling */
+    padding: 100px 80px; /* Adjust spacing */
+
+}
+
+.team-content h2 {
+    background: #222;
+    padding: 10px;
+    margin: 15px 250px;
+    border-left: 5px solid #ff007f;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(255, 0, 127, 0.2);
 }
 
 /* Fix Swiper Layout */
@@ -132,6 +166,7 @@ body {
     margin-top: 15px;
     transition: all 0.3s;
     box-shadow: 0 0 10px #ff007f;
+    text-decoration: none;
 }
 
 .neon-btn:hover {
@@ -180,15 +215,90 @@ body {
     background-color: #ff007f;
     color: white;
     border: none;
-    padding: 12px 24px;
+    padding: 12px 28px;
     font-size: 18px;
     border-radius: 6px;
     cursor: pointer;
     transition: all 0.3s;
+    margin: auto;
 }
 
 .feedback-form button:hover {
     background-color: #e60073;
     box-shadow: 0 0 10px #ff007f;
     transform: scale(1.05);
+}
+
+/* =========== RESPONSIVE DESIGN =========== */
+
+/* Small Screens (Mobile) */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 5px;
+        padding: 10px;
+    }
+
+    .navbar a {
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+
+    .team-content h2 {
+        margin: 10px auto;
+        max-width: 90%;
+        font-size: 18px;
+    }
+
+    .swiper {
+        max-width: 100%;
+    }
+
+    .project-display {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .download-section {
+        width: 100%;
+    }
+
+    .section {
+        padding: 15px;
+        margin: 15px;
+    }
+
+    .neon-btn {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+}
+
+/* Tablets (Medium Screens) */
+@media (max-width: 900px) {
+    .project-display {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .download-section {
+        width: 50%;
+    }
+
+    .team-content h2 {
+        max-width: 85%;
+        font-size: 20px;
+    }
+}
+
+/* Large Screens (Desktop) */
+@media (min-width: 1200px) {
+    .navbar {
+        gap: 25px;
+    }
+
+    .neon-btn {
+        font-size: 20px;
+        padding: 14px 28px;
+    }
 }
