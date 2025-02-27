@@ -12,29 +12,6 @@ document.addEventListener("DOMContentLoaded", function () {
         console.warn("Feedback form not found.");
     }
 
-    // Modal functionality
-    const neonButton = document.getElementById("neon_button");
-    const groupMembers = document.getElementById("group-members");
-    const closeBtn = document.querySelector(".close-btn");
-
-    if (neonButton && groupMembers && closeBtn) {
-        neonButton.addEventListener("click", function () {
-            groupMembers.style.display = "block";
-        });
-
-        closeBtn.addEventListener("click", function () {
-            groupMembers.style.display = "none";
-        });
-
-        window.addEventListener("click", function (event) {
-            if (event.target === groupMembers) {
-                groupMembers.style.display = "none";
-            }
-        });
-    } else {
-        console.warn("Modal elements not found.");
-    }
-
     // Swiper Initialization
     if (typeof Swiper !== "undefined") {
         var swiper = new Swiper(".swiper", {
@@ -63,4 +40,29 @@ document.addEventListener("DOMContentLoaded", function () {
     hamburger.addEventListener("click", function () {
         navbarLinks.classList.toggle("active"); // Toggle class
     });
+
+    // Team Members Modal
+    const teamMembersBtn = document.getElementById("teamMembersBtn");
+    const teamMembersModal = document.getElementById("teamMembersModal");
+    const closeBtn = document.querySelector(".close-btn");
+
+    if (teamMembersBtn && teamMembersModal && closeBtn) {
+        teamMembersBtn.addEventListener("click", function () {
+            teamMembersModal.style.display = "flex";
+        });
+
+        closeBtn.addEventListener("click", function () {
+            teamMembersModal.style.display = "none";
+        });
+
+        window.addEventListener("click", function (event) {
+            if (event.target === teamMembersModal) {
+                teamMembersModal.style.display = "none";
+            }
+        });
+    } else {
+        console.warn("Team Members modal elements not found.");
+    }
+
 });
+
