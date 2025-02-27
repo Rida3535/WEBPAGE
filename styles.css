@@ -10,10 +10,120 @@ body {
     padding: 0;
     box-sizing: border-box;
     font-size: 16px;
+    word-break: break-word; /* Handle long words */
+    hyphens: auto; /* Hyphenate long words */
 }
 
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
 
-/* Modal Animation */
+.logo-img {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img img {
+    width: 69px;
+    height: 50px;
+    animation: pulse 2s infinite;
+}
+
+.logo-img h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+.navbar-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.navbar-links ul li {
+    margin: 0 15px;
+}
+
+.navbar-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    position: relative;
+    transition: color 0.3s ease-in-out;
+}
+
+.navbar-links a:hover {
+    color: #00836B;
+}
+
+.navbar-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #00836B;
+    bottom: -5px;
+    left: 0;
+    transition: width 0.3s ease-in-out;
+}
+
+.navbar-links a:hover::after {
+    width: 100%;
+}
+
+.hamburger {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Team Content */
+.team-content {
+    background-image: url('images/team-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 150px 20px;
+    animation: gradientBackground 10s ease infinite;
+}
+
+.team-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.neon-btn {
+    background-color: #00836B;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 0 10px #00836B;
+    text-decoration: none;
+    animation: bounce 2s infinite;
+}
+
+.neon-btn:hover {
+    background-color: #006653;
+    box-shadow: 0 0 15px #00836B;
+    transform: scale(1.05);
+}
+
+/* Modal Styling */
 .modal {
     display: none;
     position: fixed;
@@ -28,15 +138,6 @@ body {
     animation: fadeIn 0.3s ease-in-out;
 }
 
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
-}
-
 .modal-content {
     background-color: #1c1c1c;
     padding: 20px;
@@ -48,16 +149,6 @@ body {
     animation: slideIn 0.3s ease-in-out;
 }
 
-@keyframes slideIn {
-    from {
-        transform: translateY(-20px);
-    }
-    to {
-        transform: translateY(0);
-    }
-}
-
-/* Close Button Hover Effect */
 .close-btn {
     float: right;
     font-size: 24px;
@@ -70,117 +161,65 @@ body {
     color: #006653;
 }
 
-
-
-
-
-
-/* Navbar Styling */
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0px 10px;
-    background: rgba(0, 0, 0, 0.8);
-    color: white;
-}
-
-/* Logo Styling */
-.logo-img img {
-    width: 120px;
-    height: auto;
-    display: block;
-    animation: pulse 2s infinite;
-    /* Pulse animation for logo */
-}
-
-.logo-img {
-    display: flex;
-    align-items: center;
-    margin-left: 10px;
-    padding-bottom: 10px;
-}
-
-.logo-img h2 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 600;
-    padding-left: 8px;
-}
-
-.navbar-links ul {
+.member-list {
     list-style: none;
     padding: 0;
-    margin: 0;
-    display: flex;
+    font-size: 18px;
 }
 
-.navbar-links ul li {
-    margin: 0 10px;
-}
-
-/* Navbar Link Animations */
-.navbar-links a {
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
-    position: relative;
-    transition: color 0.3s ease-in-out, text-shadow 0.3s ease-in-out;
-}
-
-.navbar-links a:hover {
-    color: #00836B;
-    /* Change color on hover */
-}
-
-/* Optional: Underline Animation */
-.navbar-links a::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 2px;
-    background: #00836B;
-    bottom: -5px;
-    left: 0;
-    transition: width 0.3s ease-in-out;
-}
-
-.navbar-links a:hover::after {
-    width: 100%;
-    /* Underline expands on hover */
-}
-
-.hamburger {
-    display: none;
-    font-size: 24px;
-    cursor: pointer;
-}
-
-/* Main Text */
-.main-text {
-    color: white;
-}
-
-/* Team Content */
-.team-content {
-    background-image: url('images/team-background.jpg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    padding: 200px 80px;
-    animation: gradientBackground 10s ease infinite;
-    /* Gradient animation */
-}
-
-.team-content h2 {
+.member-list li {
     background: #222;
-    padding: 10px;
-    margin: 15px auto;
+    color: white;
+    padding: 10px 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Sections */
+.section {
+    margin: 20px auto;
+    padding: 20px;
+    background: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
+    max-width: 800px;
+    width: 90%;
+    text-align: left;
+}
+
+.section h2 {
+    color: #00836B;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.work-item {
+    background: #222;
+    padding: 20px;
+    margin: 15px 0;
     border-left: 5px solid #00836B;
     border-radius: 8px;
     box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
-    width: 400px;
-    text-align: center;
+}
+
+.work-item h3 {
     color: #00836B;
+    margin-bottom: 10px;
+}
+
+.work-item p {
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.image-container img {
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
 }
 
 /* Swiper Container */
@@ -188,31 +227,9 @@ body {
     width: 100%;
     max-width: 800px;
     height: 400px;
-    /* Adjust height as needed */
     margin: 20px auto;
-    /* Adds spacing around the Swiper */
-
 }
 
-/* Swiper Wrapper */
-.swiper-wrapper {
-    display: flex;
-    width: 100%;
-    height: 100%;
-}
-
-/* Swiper Slide */
-.swiper-slide {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: 100%;
-    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
-    /* Slide transition */
-}
-
-/* Swiper Slide Images */
 .swiper-slide img {
     width: 100%;
     height: 100%;
@@ -220,26 +237,19 @@ body {
     border-radius: 10px;
 }
 
-/* Swiper Navigation Buttons */
 .swiper-button-prev,
 .swiper-button-next {
     color: white;
-    /* White color for arrows */
     font-size: 24px;
-    /* Default size */
     transition: transform 0.3s ease, color 0.3s ease;
-    /* Smooth transition */
 }
 
 .swiper-button-prev:hover,
 .swiper-button-next:hover {
     color: white;
-    /* Keep the color white */
     transform: scale(1.2);
-    /* Slightly increase size on hover */
 }
 
-/* Swiper Pagination */
 .swiper-pagination {
     bottom: 10px;
 }
@@ -254,140 +264,20 @@ body {
     opacity: 1;
 }
 
-/* Project Display */
-.project-display {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-}
-
-/* Sections */
-.section {
-    margin: 30px;
-    padding: 25px;
-    background: #1c1c1c;
-    border-radius: 10px;
-    box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
-    animation: fadeIn 1s ease-in-out;
-    /* Fade-in animation for sections */
-}
-
-.section h2 {
-    color: #00836B;
-    text-transform: uppercase;
-}
-
-.section.project-display {
-    display: flex;
-    flex-direction: column;
-    /* Stacks children vertically */
-    align-items: center;
-    /* Centers children horizontally */
-    text-align: center;
-    /* Centers text inside the heading */
-    padding: 20px;
-    /* Adds padding inside the container */
-}
-
-/* Horizontal layout for Swiper and Download Section */
-.swiper-download-container {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    width: 100%;
-    max-width: 1200px;
-}
-
-.section.project-display h2 {
-    margin: 0;
-    padding: 20px 0;
-    width: 100%;
-}
-
-/* Our Work Section */
-.work-item {
-    background: #222;
-    padding: 20px;
-    margin: 15px 0;
-    border-left: 5px solid #00836B;
-    border-radius: 8px;
-    box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
-}
-
-/* Image Styling */
-.image-container img {
-    border-radius: 10px;
-    box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
-    max-width: 100%;
-    height: auto;
-}
-
-/* Buttons */
-.neon-btn {
-    background-color: #00836B;
-    color: white;
-    border: none;
-    padding: 12px 0px 30px 0px;
-    font-size: 18px;
-    border-radius: 6px;
-    cursor: pointer;
-    margin-top: 15px;
-    transition: all 0.3s;
-    box-shadow: 0 0 10px #00836B;
-    text-decoration: none;
-    margin-bottom: 20px;
-    animation: bounce 2s infinite;
-    /* Bounce animation for buttons */
-}
-
-.neon-btn:hover {
-    background-color: #006653;
-    box-shadow: 0 0 15px #00836B;
-    transform: scale(1.05);
-}
-
-#download {
-    padding: 20px 0px 30px 0px;
-}
-
+/* Download Section */
 .download-section {
-    width: 30%;
-    margin-top: 20px;
-    /* Adds spacing between Swiper and download button */
     text-align: center;
-    padding-bottom: 20px;
+    margin-top: 20px;
 }
 
-#download p {
-    margin-bottom: 30px;
-    line-height: 1.6;
-}
-
-/* Member List */
-.member-list {
-    list-style: none;
-    padding: 0;
-    font-size: 18px;
-}
-
-.member-list li {
-    background: #222;
-    color: white;
-    display: inline-block;
-    padding: 10px 15px;
-    margin: 5px;
-    border-radius: 5px;
-    box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
-    animation: float 3s ease-in-out infinite;
-    /* Floating animation for team members */
+.download-section h2 {
+    margin-bottom: 20px;
 }
 
 /* Feedback Form */
 .feedback-form {
     max-width: 500px;
+    width: 90%;
     margin: auto;
     display: flex;
     flex-direction: column;
@@ -403,7 +293,6 @@ body {
     background: #1c1c1c;
     color: white;
     transition: border-color 0.3s ease, box-shadow 0.3s ease;
-    /* Input focus animation */
 }
 
 .feedback-form input:focus,
@@ -431,45 +320,41 @@ body {
     transform: scale(1.05);
 }
 
-/* FAQ Item Fade-In Animation */
-@keyframes faqFadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
+/* FAQ Section */
 .faq-item {
+    background: #222;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 5px solid #00836B;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
     animation: faqFadeIn 0.5s ease-in-out;
-    animation-fill-mode: both;
 }
 
-.faq-item:nth-child(1) {
-    animation-delay: 0.2s;
+.faq-item strong {
+    color: #00836B;
 }
 
-.faq-item:nth-child(2) {
-    animation-delay: 0.4s;
-}
-
-.faq-item:nth-child(3) {
-    animation-delay: 0.6s;
+.faq-item p {
+    margin-top: 10px;
+    line-height: 1.6;
 }
 
 /* Keyframes for Animations */
 @keyframes fadeIn {
     from {
         opacity: 0;
-        transform: translateY(20px);
     }
-
     to {
         opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-20px);
+    }
+    to {
         transform: translateY(0);
     }
 }
@@ -478,37 +363,11 @@ body {
     0% {
         transform: scale(1);
     }
-
     50% {
         transform: scale(1.1);
     }
-
     100% {
         transform: scale(1);
-    }
-}
-
-@keyframes slideIn {
-    from {
-        transform: translateX(100%);
-    }
-
-    to {
-        transform: translateX(0);
-    }
-}
-
-@keyframes gradientBackground {
-    0% {
-        background-position: 0% 50%;
-    }
-
-    50% {
-        background-position: 100% 50%;
-    }
-
-    100% {
-        background-position: 0% 50%;
     }
 }
 
@@ -516,37 +375,38 @@ body {
     0% {
         transform: translateY(0);
     }
-
     50% {
         transform: translateY(-10px);
     }
-
     100% {
         transform: translateY(0);
     }
 }
 
 @keyframes bounce {
-
-    0%,
-    20%,
-    50%,
-    80%,
-    100% {
+    0%, 20%, 50%, 80%, 100% {
         transform: translateY(0);
     }
-
     40% {
         transform: translateY(-10px);
     }
-
     60% {
         transform: translateY(-5px);
     }
 }
 
-/* =========== RESPONSIVE DESIGN =========== */
-/* Responsive Navbar */
+@keyframes faqFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
 @media (max-width: 768px) {
     .navbar-links {
         display: none;
@@ -576,29 +436,10 @@ body {
     .navbar-links.active {
         display: flex;
         animation: slideIn 0.5s ease-in-out;
-        /* Slide-in animation for navbar */
     }
 
-    /* Your Provided Snippet */
-    .team-content h2 {
-        margin: 10px auto;
-        max-width: 90%;
-        font-size: 18px;
-    }
-
-    .swiper {
-        max-width: 100%;
-    }
-
-    .swiper-download-container {
-        flex-direction: column;
-        /* Stacks children vertically on small screens */
-    }
-
-    .swiper,
-    .download-section {
-        width: 100%;
-        /* Full width on small screens */
+    .team-content h1 {
+        font-size: 2rem;
     }
 
     .section {
@@ -606,38 +447,12 @@ body {
         margin: 15px;
     }
 
+    .swiper {
+        height: 300px;
+    }
+
     .neon-btn {
         font-size: 16px;
         padding: 10px 20px;
-    }
-}
-
-/* Tablets (Medium Screens) */
-@media (max-width: 900px) {
-    .project-display {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .download-section {
-        width: 50%;
-    }
-
-    .team-content h2 {
-        margin: 10px auto;
-        max-width: 65%;
-        font-size: 18px;
-    }
-}
-
-/* Large Screens (Desktop) */
-@media (min-width: 1200px) {
-    .navbar {
-        gap: 25px;
-    }
-
-    .neon-btn {
-        font-size: 20px;
-        padding: 14px 28px;
     }
 }
