@@ -64,4 +64,21 @@ document.addEventListener("DOMContentLoaded", function () {
     } else {
         console.warn("Team Members modal elements not found.");
     }
+
+    // Image COntainer Section
+    const video = document.getElementById("flowchartVideo");
+
+    function checkVisibility() {
+        let rect = video.getBoundingClientRect();
+        if (rect.top < window.innerHeight && rect.bottom > 0) {
+            video.play();
+            video.classList.add("playing");
+        } else {
+            video.pause();
+            video.classList.remove("playing");
+        }
+    }    
+
+    window.addEventListener("scroll", checkVisibility);
+    checkVisibility(); // Check on page load
 });

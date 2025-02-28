@@ -10,7 +10,6 @@ body {
     padding: 0;
     box-sizing: border-box;
     font-size: 16px;
-    word-break: break-word;
     hyphens: auto;
 }
 
@@ -185,8 +184,8 @@ body {
     background: #1c1c1c;
     border-radius: 10px;
     box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
-    max-width: 800px;
-    width: 90%;
+    max-width: 2000px;
+    width: 100%;
     text-align: left;
     animation: fadeInUp 1s ease; /* Fade-in animation */
 }
@@ -205,6 +204,7 @@ body {
     border-left: 5px solid #00836B;
     border-radius: 8px;
     box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
+    max-width: 800px;
 }
 
 .work-item h3 {
@@ -217,21 +217,45 @@ body {
     text-align: justify;
 }
 
-.image-container img {
-    border-radius: 10px;
-    box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
+.video-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
     max-width: 100%;
-    height: auto;
-    margin-top: 10px;
-    animation: bounceIn 1s ease; /* Bounce-in animation */
+    overflow: hidden;
+}
+
+#flowchartVideo {
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+#flowchartVideo.playing {
+    opacity: 1;
+}
+
+/* Project Showcase Section */
+.project-display {
+    padding: 50px 20px;
+}
+
+/* Swiper and Download Button Container */
+.swiper-download-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px; /* Space between Swiper and Download button */
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
 /* Swiper Container */
 .swiper {
-    width: 100%;
-    max-width: 800px;
+    width: 70%; /* Adjust width as needed */
     height: 400px;
-    margin: 20px auto;
+    border-radius: 10px;
+    overflow: hidden;
 }
 
 .swiper-slide img {
@@ -271,15 +295,17 @@ body {
 /* Download Section */
 .download-section {
     text-align: center;
+    width: 25%;
     margin-top: 20px;
 }
 
 .download-section h2 {
     margin-bottom: 20px;
+    font-size: 1.5rem;
 }
 
 .download-section .neon-btn {
-    display: block;
+    display: inline-block;
     margin: 0 auto;
     padding: 12px 28px;
 }
@@ -472,6 +498,51 @@ body {
 }
 
 /* Responsive Design */
+@media (max-width: 1024px) {
+   .hamburger {
+        display: block;
+    }
+
+    .navbar-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 10px;
+        background: rgba(0, 0, 0, 0.9);
+        width: 200px;
+        border-radius: 5px;
+        padding: 10px;
+    }
+
+    .navbar-links.active {
+        display: flex;
+        animation: slideIn 0.5s ease-in-out;
+    }
+
+    .navbar-links ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar-links ul li {
+        margin: 10px 0;
+    }
+
+    .swiper {
+        height: 350px;
+    }
+
+    .team-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .neon-btn {
+        font-size: 18px;
+        padding: 12px 24px;
+    }
+}
+
 @media (max-width: 768px) {
     .hamburger {
         display: block;
@@ -519,5 +590,54 @@ body {
     .neon-btn {
         font-size: 16px;
         padding: 10px 20px;
+    }
+
+    .flowchart-container {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .flowchart-container svg {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar-links {
+        width: 180px;
+    }
+
+    .navbar-links ul li a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .team-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .section {
+        padding: 10px;
+        margin: 10px;
+    }
+
+    .swiper {
+        height: 250px;
+    }
+
+    .neon-btn {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+
+    .flowchart-container svg {
+        width: 100%;
+        height: auto;
+    }
+
+    .video-container video {
+        width: 100%;
+        height: auto;
     }
 }
