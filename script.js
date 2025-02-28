@@ -34,12 +34,13 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // Navbar Hamburger Toggle (Fixed)
-    const hamburger = document.querySelector(".hamburger");
-    const navbarLinks = document.querySelector(".navbar-links");
-
-    hamburger.addEventListener("click", function () {
-        navbarLinks.classList.toggle("active"); // Toggle class
-    });
+        const hamburger = document.querySelector(".hamburger");
+        const navbarLinks = document.querySelector(".navbar-links");
+    
+        hamburger.addEventListener("click", function () {
+            navbarLinks.classList.toggle("active");
+        });
+    
 
     // Team Members Modal
     const teamMembersBtn = document.getElementById("teamMembersBtn");
@@ -63,6 +64,4 @@ document.addEventListener("DOMContentLoaded", function () {
     } else {
         console.warn("Team Members modal elements not found.");
     }
-
 });
-
