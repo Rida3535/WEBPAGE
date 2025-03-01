@@ -267,7 +267,7 @@ body {
     border-left: 5px solid #00836B;
     border-radius: 8px;
     box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
-    max-width: 800px;
+    max-width: 1000px;
     text-align: left; /* Align text inside work items to the left */
 }
 
