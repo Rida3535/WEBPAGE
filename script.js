@@ -77,8 +77,526 @@ document.addEventListener("DOMContentLoaded", function () {
             video.pause();
             video.classList.remove("playing");
         }
-    }    
+    }
 
     window.addEventListener("scroll", checkVisibility);
     checkVisibility(); // Check on page load
+
+    particlesJS("particles-js-1", {
+        particles: {
+            number: {
+                value: 50, // Number of particles
+                density: {
+                    enable: true,
+                    value_area: 800, // Area covered by particles
+                },
+            },
+            color: {
+                value: "#00836B", // Particle color (matches your theme)
+            },
+            shape: {
+                type: "circle", // Particle shape
+            },
+            opacity: {
+                value: 0.5, // Particle opacity
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 1,
+                    opacity_min: 0.1,
+                    sync: false,
+                },
+            },
+            size: {
+                value: 3, // Particle size
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 2,
+                    size_min: 0.1,
+                    sync: false,
+                },
+            },
+            line_linked: {
+                enable: true,
+                distance: 150, // Distance between linked particles
+                color: "#00836B", // Line color
+                opacity: 0.4,
+                width: 1,
+            },
+            move: {
+                enable: true,
+                speed: 2, // Particle movement speed
+                direction: "none",
+                random: true,
+                straight: false,
+                out_mode: "out",
+                bounce: false,
+                attract: {
+                    enable: false,
+                    rotateX: 600,
+                    rotateY: 1200,
+                },
+            },
+        },
+        interactivity: {
+            detect_on: "canvas",
+            events: {
+                onhover: {
+                    enable: true,
+                    mode: "repulse", // Repulse particles on hover
+                },
+                onclick: {
+                    enable: true,
+                    mode: "push", // Push particles on click
+                },
+                resize: true,
+            },
+        },
+        retina_detect: true,
+    });
+    
+    particlesJS("particles-js-2", {
+        particles: {
+            number: {
+                value: 50, // Number of particles
+                density: {
+                    enable: true,
+                    value_area: 800, // Area covered by particles
+                },
+            },
+            color: {
+                value: "#00836B", // Particle color (matches your theme)
+            },
+            shape: {
+                type: "circle", // Particle shape
+            },
+            opacity: {
+                value: 0.5, // Particle opacity
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 1,
+                    opacity_min: 0.1,
+                    sync: false,
+                },
+            },
+            size: {
+                value: 3, // Particle size
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 2,
+                    size_min: 0.1,
+                    sync: false,
+                },
+            },
+            line_linked: {
+                enable: true,
+                distance: 150, // Distance between linked particles
+                color: "#00836B", // Line color
+                opacity: 0.4,
+                width: 1,
+            },
+            move: {
+                enable: true,
+                speed: 2, // Particle movement speed
+                direction: "none",
+                random: true,
+                straight: false,
+                out_mode: "out",
+                bounce: false,
+                attract: {
+                    enable: false,
+                    rotateX: 600,
+                    rotateY: 1200,
+                },
+            },
+        },
+        interactivity: {
+            detect_on: "canvas",
+            events: {
+                onhover: {
+                    enable: true,
+                    mode: "repulse", // Repulse particles on hover
+                },
+                onclick: {
+                    enable: true,
+                    mode: "push", // Push particles on click
+                },
+                resize: true,
+            },
+        },
+        retina_detect: true,
+    });
+    
+    particlesJS("particles-js-3", {
+        particles: {
+            number: {
+                value: 50, // Number of particles
+                density: {
+                    enable: true,
+                    value_area: 800, // Area covered by particles
+                },
+            },
+            color: {
+                value: "#00836B", // Particle color (matches your theme)
+            },
+            shape: {
+                type: "circle", // Particle shape
+            },
+            opacity: {
+                value: 0.5, // Particle opacity
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 1,
+                    opacity_min: 0.1,
+                    sync: false,
+                },
+            },
+            size: {
+                value: 3, // Particle size
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 2,
+                    size_min: 0.1,
+                    sync: false,
+                },
+            },
+            line_linked: {
+                enable: true,
+                distance: 150, // Distance between linked particles
+                color: "#00836B", // Line color
+                opacity: 0.4,
+                width: 1,
+            },
+            move: {
+                enable: true,
+                speed: 2, // Particle movement speed
+                direction: "none",
+                random: true,
+                straight: false,
+                out_mode: "out",
+                bounce: false,
+                attract: {
+                    enable: false,
+                    rotateX: 600,
+                    rotateY: 1200,
+                },
+            },
+        },
+        interactivity: {
+            detect_on: "canvas",
+            events: {
+                onhover: {
+                    enable: true,
+                    mode: "repulse", // Repulse particles on hover
+                },
+                onclick: {
+                    enable: true,
+                    mode: "push", // Push particles on click
+                },
+                resize: true,
+            },
+        },
+        retina_detect: true,
+    });
+    
+    particlesJS("particles-js-4", {
+        particles: {
+            number: {
+                value: 50, // Number of particles
+                density: {
+                    enable: true,
+                    value_area: 800, // Area covered by particles
+                },
+            },
+            color: {
+                value: "#00836B", // Particle color (matches your theme)
+            },
+            shape: {
+                type: "circle", // Particle shape
+            },
+            opacity: {
+                value: 0.5, // Particle opacity
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 1,
+                    opacity_min: 0.1,
+                    sync: false,
+                },
+            },
+            size: {
+                value: 3, // Particle size
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 2,
+                    size_min: 0.1,
+                    sync: false,
+                },
+            },
+            line_linked: {
+                enable: true,
+                distance: 150, // Distance between linked particles
+                color: "#00836B", // Line color
+                opacity: 0.4,
+                width: 1,
+            },
+            move: {
+                enable: true,
+                speed: 2, // Particle movement speed
+                direction: "none",
+                random: true,
+                straight: false,
+                out_mode: "out",
+                bounce: false,
+                attract: {
+                    enable: false,
+                    rotateX: 600,
+                    rotateY: 1200,
+                },
+            },
+        },
+        interactivity: {
+            detect_on: "canvas",
+            events: {
+                onhover: {
+                    enable: true,
+                    mode: "repulse", // Repulse particles on hover
+                },
+                onclick: {
+                    enable: true,
+                    mode: "push", // Push particles on click
+                },
+                resize: true,
+            },
+        },
+        retina_detect: true,
+    });
+    
+    particlesJS("particles-js-5", {
+        particles: {
+            number: {
+                value: 50, // Number of particles
+                density: {
+                    enable: true,
+                    value_area: 800, // Area covered by particles
+                },
+            },
+            color: {
+                value: "#00836B", // Particle color (matches your theme)
+            },
+            shape: {
+                type: "circle", // Particle shape
+            },
+            opacity: {
+                value: 0.5, // Particle opacity
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 1,
+                    opacity_min: 0.1,
+                    sync: false,
+                },
+            },
+            size: {
+                value: 3, // Particle size
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 2,
+                    size_min: 0.1,
+                    sync: false,
+                },
+            },
+            line_linked: {
+                enable: true,
+                distance: 150, // Distance between linked particles
+                color: "#00836B", // Line color
+                opacity: 0.4,
+                width: 1,
+            },
+            move: {
+                enable: true,
+                speed: 2, // Particle movement speed
+                direction: "none",
+                random: true,
+                straight: false,
+                out_mode: "out",
+                bounce: false,
+                attract: {
+                    enable: false,
+                    rotateX: 600,
+                    rotateY: 1200,
+                },
+            },
+        },
+        interactivity: {
+            detect_on: "canvas",
+            events: {
+                onhover: {
+                    enable: true,
+                    mode: "repulse", // Repulse particles on hover
+                },
+                onclick: {
+                    enable: true,
+                    mode: "push", // Push particles on click
+                },
+                resize: true,
+            },
+        },
+        retina_detect: true,
+    });
+    
+    particlesJS("particles-js-6", {
+        particles: {
+            number: {
+                value: 50, // Number of particles
+                density: {
+                    enable: true,
+                    value_area: 800, // Area covered by particles
+                },
+            },
+            color: {
+                value: "#00836B", // Particle color (matches your theme)
+            },
+            shape: {
+                type: "circle", // Particle shape
+            },
+            opacity: {
+                value: 0.5, // Particle opacity
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 1,
+                    opacity_min: 0.1,
+                    sync: false,
+                },
+            },
+            size: {
+                value: 3, // Particle size
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 2,
+                    size_min: 0.1,
+                    sync: false,
+                },
+            },
+            line_linked: {
+                enable: true,
+                distance: 150, // Distance between linked particles
+                color: "#00836B", // Line color
+                opacity: 0.4,
+                width: 1,
+            },
+            move: {
+                enable: true,
+                speed: 2, // Particle movement speed
+                direction: "none",
+                random: true,
+                straight: false,
+                out_mode: "out",
+                bounce: false,
+                attract: {
+                    enable: false,
+                    rotateX: 600,
+                    rotateY: 1200,
+                },
+            },
+        },
+        interactivity: {
+            detect_on: "canvas",
+            events: {
+                onhover: {
+                    enable: true,
+                    mode: "repulse", // Repulse particles on hover
+                },
+                onclick: {
+                    enable: true,
+                    mode: "push", // Push particles on click
+                },
+                resize: true,
+            },
+        },
+        retina_detect: true,
+    });
+    
+    particlesJS("particles-js-7", {
+        particles: {
+            number: {
+                value: 50, // Number of particles
+                density: {
+                    enable: true,
+                    value_area: 800, // Area covered by particles
+                },
+            },
+            color: {
+                value: "#00836B", // Particle color (matches your theme)
+            },
+            shape: {
+                type: "circle", // Particle shape
+            },
+            opacity: {
+                value: 0.5, // Particle opacity
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 1,
+                    opacity_min: 0.1,
+                    sync: false,
+                },
+            },
+            size: {
+                value: 3, // Particle size
+                random: true,
+                anim: {
+                    enable: true,
+                    speed: 2,
+                    size_min: 0.1,
+                    sync: false,
+                },
+            },
+            line_linked: {
+                enable: true,
+                distance: 150, // Distance between linked particles
+                color: "#00836B", // Line color
+                opacity: 0.4,
+                width: 1,
+            },
+            move: {
+                enable: true,
+                speed: 2, // Particle movement speed
+                direction: "none",
+                random: true,
+                straight: false,
+                out_mode: "out",
+                bounce: false,
+                attract: {
+                    enable: false,
+                    rotateX: 600,
+                    rotateY: 1200,
+                },
+            },
+        },
+        interactivity: {
+            detect_on: "canvas",
+            events: {
+                onhover: {
+                    enable: true,
+                    mode: "repulse", // Repulse particles on hover
+                },
+                onclick: {
+                    enable: true,
+                    mode: "push", // Push particles on click
+                },
+                resize: true,
+            },
+        },
+        retina_detect: true,
+    });
 });
