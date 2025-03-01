@@ -104,9 +104,11 @@ body {
     0% {
         transform: scale(1);
     }
+
     50% {
         transform: scale(1.1);
     }
+
     100% {
         transform: scale(1);
     }
@@ -116,9 +118,11 @@ body {
     0% {
         background-position: 0% 50%;
     }
+
     50% {
         background-position: 100% 50%;
     }
+
     100% {
         background-position: 0% 50%;
     }
@@ -127,7 +131,8 @@ body {
 .team-content h1 {
     font-size: 2.5rem;
     margin-bottom: 20px;
-    animation: glow 2s infinite; /* Glowing text animation */
+    animation: glow 2s infinite;
+    /* Glowing text animation */
 }
 
 .neon-btn {
@@ -166,7 +171,10 @@ body {
 }
 
 .modal-content {
-    background-color: #1c1c1c;
+    background-image: url('images/img.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     padding: 20px;
     border-radius: 10px;
     width: 90%;
@@ -180,7 +188,7 @@ body {
     float: right;
     font-size: 24px;
     cursor: pointer;
-    color: #00836B;
+    color: white;
     transition: color 0.3s ease;
 }
 
@@ -226,10 +234,12 @@ body {
     position: absolute;
     width: 150px;
     height: 150px;
-    background: rgba(1, 119, 97, 0.1); /* Semi-transparent green */
+    background: rgba(1, 119, 97, 0.1);
+    /* Semi-transparent green */
     border-radius: 50%;
     animation: moveShapes 10s ease-in-out infinite;
-    z-index: -1; /* Place behind other content */
+    z-index: -1;
+    /* Place behind other content */
 }
 
 .section::before {
@@ -240,7 +250,8 @@ body {
 .section::after {
     bottom: 10%;
     right: 10%;
-    animation-delay: 5s; /* Delay for the second shape */
+    animation-delay: 5s;
+    /* Delay for the second shape */
 }
 
 .particles-js {
@@ -249,25 +260,29 @@ body {
     height: 100%;
     top: 0;
     left: 0;
-    z-index: -1; /* Place behind other content */
+    z-index: -1;
+    /* Place behind other content */
 }
 
 .section h2 {
     color: #00836B;
     text-transform: uppercase;
     margin-bottom: 20px;
-    text-align: center; /* Ensure the heading is centered */
+    text-align: center;
+    /* Ensure the heading is centered */
 }
 
 .work-item {
     background: #222;
     padding: 20px;
-    margin: 15px auto; /* Center the work items */
+    margin: 15px auto;
+    /* Center the work items */
     border-left: 5px solid #00836B;
     border-radius: 8px;
     box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
     max-width: 1000px;
-    text-align: left; /* Align text inside work items to the left */
+    text-align: left;
+    /* Align text inside work items to the left */
 }
 
 .work-item h3 {
@@ -277,7 +292,8 @@ body {
 
 .work-item p {
     line-height: 1.6;
-    text-align: left; /* Justify text inside paragraphs */
+    text-align: left;
+    /* Justify text inside paragraphs */
 }
 
 .video-container {
@@ -301,25 +317,33 @@ body {
 #about-us {
     display: flex;
     flex-direction: column;
-    justify-content: center; /* Center vertically */
-    align-items: center; /* Center horizontally */
-    text-align: center; /* Center text inside the container */
+    justify-content: center;
+    /* Center vertically */
+    align-items: center;
+    /* Center horizontally */
+    text-align: center;
+    /* Center text inside the container */
     max-width: 1500px;
 }
 
 #about-us p {
-    max-width: 1000px; /* Limit the width of the text */
-    margin: 0 auto; /* Center the paragraph horizontally */
-    padding: 10px; /* Add padding for better readability */
+    max-width: 1000px;
+    /* Limit the width of the text */
+    margin: 0 auto;
+    /* Center the paragraph horizontally */
+    padding: 10px;
+    /* Add padding for better readability */
 }
 
 @keyframes moveShapes {
     0% {
         transform: translateY(0) translateX(0);
     }
+
     50% {
         transform: translateY(-50%) translateX(50%);
     }
+
     100% {
         transform: translateY(0) translateX(0);
     }
@@ -330,14 +354,17 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px; /* Space between Swiper and Download button */
+    gap: 10px;
+    /* Space between Swiper and Download button */
     max-width: 1500px;
     margin: 0 auto;
+    padding:0 0 40px 50px ;
 }
 
 /* Swiper Container */
 .swiper {
-    width: 90%; /* Adjust width as needed */
+    width: 90%;
+    /* Adjust width as needed */
     height: 500px;
     border-radius: 10px;
     overflow: hidden;
@@ -380,7 +407,7 @@ body {
 /* Download Section */
 .download-section {
     text-align: center;
-    width: 25%;
+    width: 50%;
     margin-top: 20px;
     padding-bottom: 20px
 }
@@ -402,7 +429,7 @@ body {
 }
 
 /* FAQ Section */
-#faqs{
+#faqs {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -431,7 +458,7 @@ body {
 /* Even items (Align Right) */
 .faq-item:nth-child(even) {
     align-self: flex-end;
-    text-align: right;
+    text-align: left;
 }
 
 .faq-item strong {
@@ -453,6 +480,7 @@ body {
     from {
         opacity: 0;
     }
+
     to {
         opacity: 1;
     }
@@ -462,6 +490,7 @@ body {
     from {
         transform: translateX(20px);
     }
+
     to {
         transform: translateX(0);
     }
@@ -471,9 +500,11 @@ body {
     0% {
         transform: scale(1);
     }
+
     50% {
         transform: scale(1.1);
     }
+
     100% {
         transform: scale(1);
     }
@@ -483,21 +514,30 @@ body {
     0% {
         transform: translateY(0);
     }
+
     50% {
         transform: translateY(-10px);
     }
+
     100% {
         transform: translateY(0);
     }
 }
 
 @keyframes bounce {
-    0%, 20%, 50%, 80%, 100% {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
         transform: translateY(0);
     }
+
     40% {
         transform: translateY(-10px);
     }
+
     60% {
         transform: translateY(-5px);
     }
@@ -508,6 +548,7 @@ body {
         opacity: 0;
         transform: translateY(20px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -518,9 +559,11 @@ body {
     0% {
         text-shadow: 0 0 5px #00836B, 0 0 10px #00836B, 0 0 20px #00836B;
     }
+
     50% {
         text-shadow: 0 0 10px #00836B, 0 0 20px #00836B, 0 0 30px #00836B;
     }
+
     100% {
         text-shadow: 0 0 5px #00836B, 0 0 10px #00836B, 0 0 20px #00836B;
     }
@@ -530,15 +573,19 @@ body {
     0% {
         transform: rotate(0deg);
     }
+
     100% {
         transform: rotate(360deg);
     }
 }
 
 @keyframes floatUpDown {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0);
     }
+
     50% {
         transform: translateY(-10px);
     }
@@ -549,10 +596,12 @@ body {
         transform: scale(0.5);
         opacity: 0;
     }
+
     60% {
         transform: scale(1.2);
         opacity: 1;
     }
+
     100% {
         transform: scale(1);
     }
@@ -563,6 +612,7 @@ body {
         opacity: 0;
         transform: translateY(20px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -571,7 +621,7 @@ body {
 
 /* Responsive Design */
 @media (max-width: 1024px) {
-   .hamburger {
+    .hamburger {
         display: block;
     }
 
@@ -620,7 +670,10 @@ body {
     }
 
     .faq-item {
-        max-width: 90%; /* Slightly smaller width for better readability */
+        max-width: 90%;
+        min-width: unset;
+        padding: 18px;
+        margin: 12px 0;
     }
 }
 
@@ -684,16 +737,19 @@ body {
     }
 
     .faq-item {
-        max-width: 100%; /* Full width on smaller screens */
-        min-width: auto; /* Remove fixed minimum width */
-        text-align: left; /* Align all items to the left */
-        align-self: center; /* Center all items */
+        max-width: 100%;
+        padding: 15px;
+        margin: 10px 0;
     }
 
     .faq-item:nth-child(odd),
     .faq-item:nth-child(even) {
-        align-self: center; /* Center all items */
-        text-align: left; /* Align all items to the left */
+        align-self: center;
+        text-align: left;
+    }
+
+    .download-section {
+        width: 50%;
     }
 }
 
@@ -741,15 +797,16 @@ body {
     }
 
     .faq-item {
-        padding: 15px; /* Reduce padding for smaller screens */
-        margin: 10px 0; /* Reduce margin for smaller screens */
+        padding: 12px;
+        margin: 8px 0;
     }
 
     .faq-item strong {
-        font-size: 1.1rem; /* Adjust font size for smaller screens */
+        font-size: 14px;
     }
 
     .faq-item p {
-        font-size: 1rem; /* Adjust font size for smaller screens */
+        font-size: 14px;
+        line-height: 1.4;
     }
 }
