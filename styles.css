@@ -354,11 +354,10 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
-    /* Space between Swiper and Download button */
+    gap: 20px; /* Increased gap for better spacing */
     max-width: 1500px;
     margin: 0 auto;
-    padding:0 0 40px 40px ;
+    padding: 0 20px 40px 20px; /* Adjusted padding for better alignment */
 }
 
 /* Swiper Container */
@@ -654,10 +653,13 @@ body {
     .swiper-download-container {
         flex-direction: column;
         gap: 30px;
+        align-items: center;
+        padding: 0 20px 40px 20px; /* Consistent padding */
     }
 
     .swiper {
-        height: 350px;
+        width: 100%; /* Full width for better responsiveness */
+        height: 400px; /* Adjusted height for tablets */
     }
 
     .team-content h1 {
@@ -674,6 +676,26 @@ body {
         min-width: unset;
         padding: 18px;
         margin: 12px 0;
+    }
+
+    .flowchart-container svg {
+        width: auto;
+        height: auto;
+    }
+
+    .video-container video {
+        width: 100%;
+        height: auto;
+    }
+
+    .flowchart-container svg {
+        width: auto;
+        height: auto;
+    }
+
+    .video-container video {
+        width: 100%;
+        height: auto;
     }
 }
 
@@ -715,6 +737,10 @@ body {
     .section {
         padding: 15px;
         margin: 15px;
+    }
+
+    .swiper-download-container {
+        padding: 0 15px 30px 15px; /* Reduced padding for smaller screens */
     }
 
     .swiper {
@@ -775,6 +801,10 @@ body {
     .section {
         padding: 10px;
         margin: 10px;
+    }
+
+    .swiper-download-container {
+        padding: 0 10px 20px 10px; /* Minimal padding for mobile */
     }
 
     .swiper {
