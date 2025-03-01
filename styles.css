@@ -358,7 +358,7 @@ body {
     /* Space between Swiper and Download button */
     max-width: 1500px;
     margin: 0 auto;
-    padding:0 0 40px 50px ;
+    padding:0 0 40px 40px ;
 }
 
 /* Swiper Container */
@@ -787,7 +787,7 @@ body {
     }
 
     .flowchart-container svg {
-        width: 100%;
+        width: auto;
         height: auto;
     }
 
