@@ -11,7 +11,7 @@ body {
     box-sizing: border-box;
     font-size: 18px;
     line-height: 1.8;
-    hyphens: auto;
+    hyphens: none;
 }
 
 /* Navbar Styling (Left Untouched) */
@@ -208,7 +208,6 @@ body {
 .section {
     margin: 20px auto;
     padding: 20px;
-/*background: linear-gradient(-45deg, #121212, #1c1c1c, #00836B, #006653);*/
     background-size: 400% 400%;
     animation: gradientBackground 10s ease infinite;
     border-radius: 10px;
@@ -444,6 +443,11 @@ body {
     line-height: 1.6;
 }
 
+/* Feedback Section */
+#feedback p {
+    text-align: center;
+}
+
 /* Keyframes for Animations */
 @keyframes fadeIn {
     from {
@@ -456,10 +460,10 @@ body {
 
 @keyframes slideIn {
     from {
-        transform: translateY(-20px);
+        transform: translateX(20px);
     }
     to {
-        transform: translateY(0);
+        transform: translateX(0);
     }
 }
 
@@ -597,6 +601,11 @@ body {
         margin: 10px 0;
     }
 
+    .swiper-download-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
     .swiper {
         height: 350px;
     }
@@ -608,6 +617,10 @@ body {
     .neon-btn {
         font-size: 18px;
         padding: 12px 24px;
+    }
+
+    .faq-item {
+        max-width: 90%; /* Slightly smaller width for better readability */
     }
 }
 
@@ -669,11 +682,29 @@ body {
         width: 100%;
         height: auto;
     }
+
+    .faq-item {
+        max-width: 100%; /* Full width on smaller screens */
+        min-width: auto; /* Remove fixed minimum width */
+        text-align: left; /* Align all items to the left */
+        align-self: center; /* Center all items */
+    }
+
+    .faq-item:nth-child(odd),
+    .faq-item:nth-child(even) {
+        align-self: center; /* Center all items */
+        text-align: left; /* Align all items to the left */
+    }
 }
 
 @media (max-width: 480px) {
     .navbar-links {
         width: 180px;
+    }
+
+    .navbar-links.active {
+        display: flex;
+        animation: slideIn 0.5s ease-in-out;
     }
 
     .navbar-links ul li a {
@@ -707,5 +738,18 @@ body {
     .video-container video {
         width: 100%;
         height: auto;
+    }
+
+    .faq-item {
+        padding: 15px; /* Reduce padding for smaller screens */
+        margin: 10px 0; /* Reduce margin for smaller screens */
+    }
+
+    .faq-item strong {
+        font-size: 1.1rem; /* Adjust font size for smaller screens */
+    }
+
+    .faq-item p {
+        font-size: 1rem; /* Adjust font size for smaller screens */
     }
 }
