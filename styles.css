@@ -2,7 +2,7 @@
 
 /* General Page Styling */
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     background-color: #121212;
     color: white;
     text-align: center;
@@ -10,10 +10,11 @@ body {
     padding: 0;
     box-sizing: border-box;
     font-size: 18px;
+    line-height: 1.8;
     hyphens: auto;
 }
 
-/* Navbar Styling */
+/* Navbar Styling (Left Untouched) */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -87,14 +88,40 @@ body {
     cursor: pointer;
 }
 
-/* Team Content */
+/* Team Content with Background Image Animation */
 .team-content {
     background-image: url('images/team-background.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     padding: 150px 20px;
-    animation: gradientBackground 10s ease infinite;
+    animation: gradientBackground 10s ease infinite, zoomPan 20s ease infinite;
+    position: relative;
+    overflow: hidden;
+}
+
+@keyframes zoomPan {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes gradientBackground {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
 }
 
 .team-content h1 {
@@ -185,27 +212,27 @@ body {
     border-radius: 10px;
     box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
     max-width: 1500px;
-    width: 100%;
+    width: 90%;
     text-align: left;
     animation: fadeInUp 1s ease; /* Fade-in animation */
-align-items: center;
 }
 
 .section h2 {
     color: #00836B;
     text-transform: uppercase;
     margin-bottom: 20px;
-    text-align: center;
+    text-align: center; /* Ensure the heading is centered */
 }
 
 .work-item {
     background: #222;
     padding: 20px;
-    margin: 15px 0;
+    margin: 15px auto; /* Center the work items */
     border-left: 5px solid #00836B;
     border-radius: 8px;
     box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
     max-width: 800px;
+    text-align: left; /* Align text inside work items to the left */
 }
 
 .work-item h3 {
@@ -215,7 +242,7 @@ align-items: center;
 
 .work-item p {
     line-height: 1.6;
-    text-align: justify;
+    text-align: left; /* Justify text inside paragraphs */
 }
 
 .video-container {
@@ -309,6 +336,10 @@ align-items: center;
     display: inline-block;
     margin: 0 auto;
     padding: 12px 28px;
+}
+
+.download-section-slides {
+    align-content: center;
 }
 
 /* Feedback Form */

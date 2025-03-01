@@ -157,12 +157,38 @@
     <section class="section" id="faqs">
         <h2>Q/A</h2>
         <div class="faq-item">
-            <strong>Q: What is the purpose of this project?</strong>
-            <p>A: This project aims to provide insights into...</p>
+            <strong>Q: Why did we use keyframes in CSS?</strong>
+            <p>A: We used keyframes in CSS to create smooth animations for various elements on the page. Keyframes allow us to define different stages of an animation, enabling effects like fading, moving, scaling, or changing colors dynamically over time. In our project, keyframes helped in enhancing the user experience by making visual elements more engaging.</p>
         </div>
         <div class="faq-item">
-            <strong>Q: How can I contribute?</strong>
-            <p>A: You can contribute by...</p>
+            <strong>Q: How did we ensure that alert boxes appeared at random positions?</strong>
+            <p>A: By default, JavaScript’s alert() function always appears in the top-center of the screen, and it cannot be repositioned. To overcome this limitation, we used custom modal dialogs instead of the built-in alert(). We achieved random positioning using JavaScript’s Math.random() function to generate random top and left values, then applied these values to the modal’s CSS position property dynamically.</p>
+        </div>
+        <div class="faq-item">
+            <strong>Q: How did we measure the user's reaction time?</strong>
+            <p>A: We used JavaScript's Date.now() function to record the time when the alert box appeared and the time when the user clicked "OK." By calculating the difference between these two timestamps, we obtained the reaction time.</p>
+        </div>
+        <div class="faq-item">
+            <strong>Q: What challenges did we face while implementing this project?</strong>
+            <p><li>Customizing the alert box position was tricky because the default alert() function cannot be styled. We solved this by using a custom modal.</li>
+            <li>Ensuring randomness while maintaining fairness in timing was another challenge. We carefully controlled the intervals at which the alerts appeared using setTimeout() and Math.random().</li>
+            <li>Some browsers handled modal dialogs differently, so we had to ensure cross-browser compatibility.</li></p>
+        </div>
+        <div class="faq-item">
+            <strong>Q:  What questions did the opponent team ask us?</strong>
+            <p><li>Why did you use CSS keyframes? (As explained in Q1)</li>
+                <li>How did you randomize the alert box position? (As explained in Q2)</li>
+                <li>Why not just use JavaScript alert() instead of a custom modal?
+                    → We needed control over positioning, styling, and animations, which alert() does not allow.</li>
+                <li>How did you calculate the reaction time? (As explained in Q3)</li>
+            </p>
+        </div>
+        <div class="faq-item">
+            <strong>Q: What improvements could be made to this project?</strong>
+            <p><li>Adding sound effects when an alert appears to enhance user engagement.</li>
+                <li>Introducing difficulty levels, where alert appearances become faster over time.</li>
+                <li>Allowing users to choose between different alert styles and themes.</li>
+            </p>
         </div>
     </section>
 
@@ -180,7 +206,7 @@
 
     <section class="section" id="download">
         <h2>Get the Presentation</h2>
-        <div class="download-section">
+        <div class="download-section-slides">
             <p>Click the button below to download project resources.</p>
             <a href="downloads/IAD PPT.pdf" download class="neon-btn">Download Slides</a>
         </div>
