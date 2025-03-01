@@ -9,7 +9,7 @@ body {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-size: 16px;
+    font-size: 18px;
     hyphens: auto;
 }
 
@@ -184,10 +184,11 @@ body {
     background: #1c1c1c;
     border-radius: 10px;
     box-shadow: 0px 4px 10px rgba(0, 131, 107, 0.6);
-    max-width: 2000px;
+    max-width: 1500px;
     width: 100%;
     text-align: left;
     animation: fadeInUp 1s ease; /* Fade-in animation */
+align-items: center;
 }
 
 .section h2 {
