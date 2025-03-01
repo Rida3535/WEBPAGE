@@ -227,7 +227,7 @@ body {
     position: absolute;
     width: 150px;
     height: 150px;
-    background: rgba(0, 100, 80, 0.1); /* Darker semi-transparent green */
+    background: rgba(1, 119, 97, 0.1); /* Semi-transparent green */
     border-radius: 50%;
     animation: moveShapes 10s ease-in-out infinite;
     z-index: -1; /* Place behind other content */
@@ -400,53 +400,6 @@ body {
 .download-section-slides {
     text-align: center;
     padding-bottom: 40px;
-}
-
-/* Feedback Form */
-.feedback-form {
-    max-width: 500px;
-    width: 90%;
-    margin: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    padding-bottom: 40px;
-}
-
-.feedback-form input,
-.feedback-form textarea {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #00836B;
-    border-radius: 5px;
-    background: #1c1c1c;
-    color: white;
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
-}
-
-.feedback-form input:focus,
-.feedback-form textarea:focus {
-    border-color: #00836B;
-    box-shadow: 0 0 10px #00836B;
-}
-
-.feedback-form button {
-    background-color: #00836B;
-    box-shadow: 0 0 10px #00836B;
-    color: white;
-    border: none;
-    padding: 12px 28px;
-    font-size: 18px;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: all 0.3s;
-    margin: auto;
-}
-
-.feedback-form button:hover {
-    background-color: #006653;
-    box-shadow: 0 0 10px #00836B;
-    transform: scale(1.05);
 }
 
 /* FAQ Section */

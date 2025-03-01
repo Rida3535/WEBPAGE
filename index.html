@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IAD GROUP-8</title>
-     <!-- Add Favicon -->
-     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <!-- Add Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="styles.css"> <!-- Linking CSS -->
@@ -100,7 +100,7 @@
             <div class="video-container">
                 <video id="flowchartVideo" width="800" height="500" muted>
                     <source src="images/flowchart.mp4" type="video/mp4">
-                </video>                                
+                </video>
             </div>
         </div>
     </section>
@@ -125,7 +125,8 @@
 
             <div class="download-section">
                 <h2>Project Link</h2>
-                <a href="https://alertboxlab.netlify.app" class="neon-btn">Explore Our Project</a>            </div>
+                <a href="https://alertboxlab.netlify.app" class="neon-btn">Explore Our Project</a>
+            </div>
         </div>
     </section>
 
@@ -164,25 +165,40 @@
         <h2>Q/A</h2>
         <div class="faq-item" id="Q1">
             <strong>Q1: Why did we use keyframes in CSS?</strong>
-            <p>A: We used keyframes in CSS to create smooth animations for various elements on the page. Keyframes allow us to define different stages of an animation, enabling effects like fading, moving, scaling, or changing colors dynamically over time. In our project, keyframes helped in enhancing the user experience by making visual elements more engaging.</p>
+            <p>A: We used keyframes in CSS to create smooth animations for various elements on the page. Keyframes allow
+                us to define different stages of an animation, enabling effects like fading, moving, scaling, or
+                changing colors dynamically over time. In our project, keyframes helped in enhancing the user experience
+                by making visual elements more engaging.</p>
         </div>
         <div class="faq-item" id="Q2">
             <strong>Q2: How did we ensure that alert boxes appeared at random positions?</strong>
-            <p>A: By default, JavaScript’s alert() function always appears in the top-center of the screen, and it cannot be repositioned. To overcome this limitation, we used custom modal dialogs instead of the built-in alert(). We achieved random positioning using JavaScript’s Math.random() function to generate random top and left values, then applied these values to the modal’s CSS position property dynamically.</p>
+            <p>A: By default, JavaScript’s alert() function always appears in the top-center of the screen, and it
+                cannot be repositioned. To overcome this limitation, we used custom modal dialogs instead of the
+                built-in alert(). We achieved random positioning using JavaScript’s Math.random() function to generate
+                random top and left values, then applied these values to the modal’s CSS position property dynamically.
+            </p>
         </div>
         <div class="faq-item" id="Q3">
             <strong>Q3: How did we measure the user's reaction time?</strong>
-            <p>A: We used JavaScript's Date.now() function to record the time when the alert box appeared and the time when the user clicked "OK." By calculating the difference between these two timestamps, we obtained the reaction time.</p>
+            <p>A: We used JavaScript's Date.now() function to record the time when the alert box appeared and the time
+                when the user clicked "OK." By calculating the difference between these two timestamps, we obtained the
+                reaction time.</p>
         </div>
         <div class="faq-item" id="Q4">
             <strong>Q4: What challenges did we face while implementing this project?</strong>
-            <p><li>Customizing the alert box position was tricky because the default alert() function cannot be styled. We solved this by using a custom modal.</li>
-            <li>Ensuring randomness while maintaining fairness in timing was another challenge. We carefully controlled the intervals at which the alerts appeared using setTimeout() and Math.random().</li>
-            <li>Some browsers handled modal dialogs differently, so we had to ensure cross-browser compatibility.</li></p>
+            <p>
+                <li>Customizing the alert box position was tricky because the default alert() function cannot be styled.
+                    We solved this by using a custom modal.</li>
+                <li>Ensuring randomness while maintaining fairness in timing was another challenge. We carefully
+                    controlled the intervals at which the alerts appeared using setTimeout() and Math.random().</li>
+                <li>Some browsers handled modal dialogs differently, so we had to ensure cross-browser compatibility.
+                </li>
+            </p>
         </div>
         <div class="faq-item" id="Q5">
-            <strong>Q5:  What questions did the opponent team ask us?</strong>
-            <p><li>Why did you use CSS keyframes? (As explained in Q1)</li>
+            <strong>Q5: What questions did the opponent team ask us?</strong>
+            <p>
+                <li>Why did you use CSS keyframes? (As explained in Q1)</li>
                 <li>How did you randomize the alert box position? (As explained in Q2)</li>
                 <li>Why not just use JavaScript alert() instead of a custom modal?
                     → We needed control over positioning, styling, and animations, which alert() does not allow.</li>
@@ -191,7 +207,8 @@
         </div>
         <div class="faq-item" id="Q6">
             <strong>Q6: What improvements could be made to this project?</strong>
-            <p><li>Adding sound effects when an alert appears to enhance user engagement.</li>
+            <p>
+                <li>Adding sound effects when an alert appears to enhance user engagement.</li>
                 <li>Introducing difficulty levels, where alert appearances become faster over time.</li>
                 <li>Allowing users to choose between different alert styles and themes.</li>
             </p>
@@ -222,15 +239,20 @@
 
     <section class="section" id="feedback">
         <div id="particles-js-7" class="particles-js"></div>
+        <div class="work-item">
         <h2> Our Feedback</h2>
-<p><br> This project was inspired by the need to measure user reaction times in an interactive and engaging way. It combines HTML, CSS, 
-and JavaScript to create a dynamic and user-friendly application, with insights gained from analyzing browser 
-performance and alert box behavior. We:</br>
-        <br>1. Replaced traditional alert() with custom div alerts for non-blocking interactions.  </br>
-        <br> 2. Tested on Chrome, Firefox, and Edge to analyze rendering speed and consistency.  </br>
-        <br> 3. Used DOM manipulation and event handling for dynamic alert creation and user interaction.  </br>
-        <br> 4. Added CSS animations for smooth transitions and improved user experience.  </br>
-        <br> 5. Displayed average reaction time to provide clear feedback to users.</br></p>
+        <p>This project was inspired by the need to measure user reaction times in an interactive and engaging way. It
+            combines HTML, CSS,
+            and JavaScript to create a dynamic and user-friendly application, with insights gained from analyzing
+            browser
+            performance and alert box behavior. We:
+            <li>Replaced traditional alert() with custom div alerts for non-blocking interactions.</li>
+            <li>Tested on Chrome, Firefox, and Edge to analyze rendering speed and consistency.</li>
+            <li>Used DOM manipulation and event handling for dynamic alert creation and user interaction.</li>
+            <li>Added CSS animations for smooth transitions and improved user experience.</li>
+            <li>Displayed average reaction time to provide clear feedback to users.</li>
+        </p>
+    </div>
     </section>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
