@@ -26,6 +26,20 @@ body {
     top: 0;
     z-index: 1000;
 }
+.logo-link {
+    text-decoration: none; /* Remove underline */
+    display: inline-block; /* Ensure the link wraps the image properly */
+}
+
+.logo-link img {
+    transition: transform 0.3s ease; /* Add a smooth hover effect */
+}
+
+.logo-link:hover img {
+    transform: scale(1.1); /* Slightly enlarge the logo on hover */
+}
+
+
 
 .logo-img {
     display: flex;
